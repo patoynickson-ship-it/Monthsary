@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Monthsary 💕</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#ffc0cb;
+    overflow:hidden;
+    text-align:center;
+}
+
+/* floating hearts */
+.heart{
+    position:absolute;
+    color:#ff4d6d;
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(100vh);opacity:1;}
+    100%{transform:translateY(-10vh);opacity:0;}
+}
+
+/* main container */
+.container{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* pointer */
+.pointer{
+    font-size:60px;
+    margin-bottom:10px;
+    animation:point 1s infinite;
+}
+
+@keyframes point{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(10px);}
+    100%{transform:translateY(0);}
+}
+
+/* row */
+.row{
+    display:flex;
+    align-items:center;
+}
+
+/* corgi */
+.corgi{
+    width:120px;
+}
+
+/* big mail */
+.mail{
+    font-size:220px;
+    cursor:pointer;
+    margin:0 20px;
+}
+
+/* hearts */
+.hearts{
+    font-size:35px;
+    color:red;
+}
+
+/* click text */
+.clickText{
+    font-size:24px;
+    font-weight:bold;
+    color:#8b0000;
+    margin-top:96px;
+}
+
+/* pump animation */
+.pump{
+    animation:pump 0.3s;
+}
+
+@keyframes pump{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.3);}
+    100%{transform:scale(1);}
+}
+
+/* pop animation */
+.pop{
+    animation:pop 0.4s forwards;
+}
+
+@keyframes pop{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.7);}
+    100%{transform:scale(0);opacity:0;}
+}
+
+/* message box */
+.message{
+    display:none;
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    overflow-y:auto;
+    padding-left:2in;
+    padding-right:2in;
+    padding-top:60px;
+    padding-bottom:60px;
+    box-sizing:border-box;
+    font-size:20px;
+    color:#8b0000;
+    text-align:justify;
+    line-height:1.6;
+    background:#ffc0cb;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="pointer">👇</div>
+
+<div class="row">
+<img class="corgi" src="https://media.tenor.com/9qk2gH2XG8YAAAAi/corgi-dance.gif">
+
+<span class="mail" id="mail" onclick="clickMail()">💌</span>
+
+<img class="corgi" src="https://media.tenor.com/9qk2gH2XG8YAAAAi/corgi-dance.gif">
+</div>
+
+<div class="hearts">❤️ ❤️</div>
+
+<div class="clickText">Click here Asawa ko 💕</div>
+
+</div>
+
+<div class="message" id="message">
+
+<b>Happy Monthsary My Asawa 💖</b><br><br>
+
+Happy Monthsary Mommy kooo, it's been a month since you answer my question, I'm so happy to have you in my life and I feel so at ease to talk to you every single day, Mommy ko I'm so proud to be your partner, and I'm always going to be by your side even at your worst or not, since nung dumating ka sa buhay ko, unti unting nag bago yung paningin ko sa mundo, diko akalaing a person like you still exist, before I feel so lost to find a loyal one and I even think that there's none, I feel so hopeless and I stop, but unexpectedly I fall to you, It so feel different, before when I was started courting you, it feels so different, I didn't know that even just a word's of mine you appreciate that much, I feel so so so happy on that time, and napa isip nalang ako na "Grabe, I was wrong, I thought it would be the same nung nililigawan ko before" and napa wow nalang talaga ko, I still remember those things na panay join ako sayo sa roblox "HAHAHAHAHA" at that time grabe yung saya ko pag Nakita kitang online at naglalaro, na e excite talaga ko ng sobra dun, grabe yung saya ko nung Nakita kita na nag lalive dun sa TikTok, ini stalk kita araaw araw dun kong nag lalive kaba o hinde, at that time andun si ate, grabe yung saya ko na pinamigay kalang nya saken HAHAHAHAA.
+
+<br><br>
+
+Until then I was so so so super happy nung first interaction ko kay Mama ket di naman ganun kahaba, it was my first time to feel so at ease when talking sa parent's ng nililigawan ko at walang iba kundi sa parents mo, ang saya ko na I feel being accepted by your family, I did not expect na sasagutin moko, nahihirapan pa nga ko kong ano itatanong bago moko saguti at that time HAHAHAHA grabe yung ano ko dun siniseach ko talaga kasi never in my courting era sinagot ako or may successful na courting.
+
+<br><br>
+
+I'm really really happy Mommy ko to have you in my life, if there's a infinite chance to choose again I will still always choose you, let us stay strong sa relationship natin and I pray to God na he will protect our relationship. Mommy ko stay strong everyday, if you're tired you can rest, if you're sad you can cry, if you are depressed you can let those words out, if you had no one to turn on you have me and I will always be here for you anytime or kahit saan paman yan or sa anong situation.
+
+<br><br>
+
+If I know what love is, it is because of you.  
+Happy Monthsary again Mommy ko.
+
+<br><br>
+
+To the deepest hole in this universe  
+<b>I love you ♡</b>
+<b> @Nick Asawa ni Fiona</b>
+
+</div>
+
+<script>
+
+let clicks=0;
+
+function clickMail(){
+
+let mail=document.getElementById("mail");
+
+clicks++;
+
+mail.classList.remove("pump");
+void mail.offsetWidth;
+mail.classList.add("pump");
+
+if(clicks>=3){
+
+mail.classList.remove("pump");
+mail.classList.add("pop");
+
+setTimeout(()=>{
+document.querySelector(".container").style.display="none";
+document.getElementById("message").style.display="block";
+document.body.style.overflow="auto";
+},400);
+
+}
+
+}
+
+/* floating hearts */
+for(let i=0;i<30;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(15+Math.random()*25)+"px";
+heart.style.animationDuration=(4+Math.random()*3)+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
